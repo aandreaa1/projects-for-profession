@@ -1,0 +1,28 @@
+#Vehicle Performance Calculator
+
+print("---Vehicle Performance Calculator---")
+print(" ")
+print("1. Hp to weight ratio")
+print("2. Fuel Cost")
+print("3. Exit")
+print(" ")
+choice = input("Choose an option: ")
+
+if choice == "1":
+    hp = float(input("Enter horsepower: "))
+    weight = float(input("Enter vehicle weight: "))
+
+    ratio = weight/hp
+    print("Weight to HP ratio: ", ratio)
+
+elif choice == "2":
+    miles = float(input("Miles: "))
+    mpg = float(input("MPG: "))
+    gas_price = float(input("Gas Price: "))
+
+    gallons_needed = miles/mpg
+    fuel_cost = gallons_needed * gas_price
+    print(f"Fuel cost: ${fuel_cost:.2f}")
+
+elif choice == "3":
+    print("Goodbye!")
